@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938265303734",
+    "project_id": "road-12e01",
+    "storage_bucket": "road-12e01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938265303734:android:f91a6f4378243361e9a417",
+        "android_client_info": {
+          "package_name": "com.example.road"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC28KryqkhaX0yOsJMOIYV8Tn5Z0_DFfRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
